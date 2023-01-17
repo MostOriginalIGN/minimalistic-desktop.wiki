@@ -1,4 +1,4 @@
-# Minimalistic Desktop Documentation
+# Minimalistic Desktop
 
 ![GitHub](https://img.shields.io/github/license/Astrogamer54/minimalistic-desktop)
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/Astrogamer54/minimalistic-desktop)
