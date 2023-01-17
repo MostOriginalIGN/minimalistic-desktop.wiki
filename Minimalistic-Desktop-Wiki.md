@@ -45,3 +45,9 @@ Ex:
 ```
 
 In `index.js` at the top of the file. set `numImg` to how many images you put and `wallpaperType` to 0
+
+# Credits
+
+Lyrics API: [`NetEase`](https://music.xianqiao.wang/neteaseapiv2)
+
+LRC Parser: <https://github.com/anhthii/lrc-parser>
